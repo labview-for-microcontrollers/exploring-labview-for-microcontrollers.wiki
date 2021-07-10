@@ -1,1 +1,3 @@
-Welcome to the exploring-labview-for-microcontrollers wiki!
+Welcome in! We're excited to have your interest in taking the Vireo engine to the next level and expanding the level of systems that LabVIEW generated code can be deployed to.
+
+If you're looking for information on getting started with this project be sure to check out the [Getting Started Resources](https://github.com/labview-for-microcontrollers/exploring-labview-for-microcontrollers/wiki/Getting-Started-Resources) page of this wiki for links to documentation and other resources around the web.
