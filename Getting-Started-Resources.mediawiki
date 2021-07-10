@@ -24,3 +24,4 @@ MicroPython is currently viewed as the example to work towards that achieves the
 
 Of note for the target organization is the `ports` folder that contains various platforms which then contain various hardware configurations for those platforms.
 # [https://github.com/micropython/micropython MicroPython Github Repo]
+# [https://github.com/micropython/micropython/tree/master/ports/rp2 Pi Pico port within MicroPython Repo]
