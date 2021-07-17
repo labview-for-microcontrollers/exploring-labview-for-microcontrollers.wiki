@@ -1,0 +1,8 @@
+__TOC__
+
+== Implementing Languages & Compilers ==
+Understanding how programs can parse source code, how that gets represented in memory, and can be executed on or transformed to other languages will be very helpful as we work on optimizing the Vireo engine for much smaller targets.
+
+# [https://lisperator.net/pltut/ How to Implement a Programming Language] - "Simple" language parsing and executing implemented in JavaScript
+# [https://en.wikipedia.org/wiki/Recursive_descent_parser Recursive Descent Parser] - The parser style used in the above example
+# [https://en.wikipedia.org/wiki/Abstract_syntax_tree Abstract Syntax Tree (AST)] - Typical way to represent the source syntax in memory
