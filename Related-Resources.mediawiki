@@ -12,7 +12,9 @@ Understanding how programs can parse source code, how that gets represented in m
 == CMake Build System ==
 CMake is an application that runs through configuration files & scripts to create Makefiles that can then be run with Make. CMake provides features and optional operations that make it easier to configure builds with lots of options (IE target platforms, feature sets, etc.) than would be typically accomplished with Makefiles.
 
-#[https://cmake.org/cmake/help/latest/index.html CMake Reference Documentation]
+# [https://cmake.org/cmake/help/latest/index.html CMake Reference Documentation]
+## Jump to the [https://cmake.org/cmake/help/latest/guide/tutorial/index.html CMake Tutorial]
+## And the [https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html CMake Build System]
 
 
 == Optimizing C/C++ Builds ==
