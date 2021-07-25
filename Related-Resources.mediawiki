@@ -11,4 +11,4 @@ Understanding how programs can parse source code, how that gets represented in m
 
 == Optimizing C/C++ Builds ==
 
-# [https://tetzank.github.io/posts/removing-unused-code/ Removing unused code with gcc/g++]
+# [https://tetzank.github.io/posts/removing-unused-code/ Removing unused code with gcc]
